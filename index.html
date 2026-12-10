@@ -4,248 +4,241 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Rider Company</title>
-<meta name="description" content="The Rider Company looks after artists and crew backstage at festivals and live shows: hospitality and riders, advancing, dressing rooms, ground transport and festival content.">
+<meta name="description" content="The Rider Company makes the backstage extras for festivals: welcome packs, bespoke posters, branded crates and chocolate, local produce, instrument furniture and backstage suppliers. London and Oslo.">
 <link rel="canonical" href="https://the-rider-company.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Rider Company — let's create a better backstage">
-<meta property="og:description" content="Artist hospitality, advancing and backstage operations for festivals and live shows.">
+<meta property="og:title" content="The Rider Company — to create a better backstage">
+<meta property="og:description" content="Welcome packs, bespoke posters, branded crates and more for festival backstages. London / Oslo.">
 <meta property="og:url" content="https://the-rider-company.com/">
-<meta property="og:image" content="https://the-rider-company.com/assets/img/festival-aerial.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23110f0e'/%3E%3Crect x='14' y='10' width='36' height='44' rx='4' fill='%23f3efe6'/%3E%3Crect x='14' y='10' width='36' height='12' rx='4' fill='%23e2412f'/%3E%3Crect x='26' y='4' width='12' height='4' rx='2' fill='%23f3efe6'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"The Rider Company","url":"https://the-rider-company.com/","email":"joel@the-rider-company.com","sameAs":["https://www.instagram.com/theridercompany/"],"description":"Artist hospitality, advancing and backstage operations for festivals and live shows."}</script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://the-rider-company.com/og-image.jpg">
+<meta name="twitter:image" content="https://the-rider-company.com/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"The Rider Company","url":"https://the-rider-company.com/","email":"joel@the-rider-company.com","sameAs":["https://www.instagram.com/theridercompany/"],"description":"Backstage extras for festivals: welcome packs, posters, branded crates, local produce."}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: backstage at night, calm and competent, understated British, no hype.
-   IDEA: an all-areas laminate and a printed artist rider, the two objects that run a backstage.
-   PICTURE: a laminate pass on a lanyard swaying under stage beams.
-   COLOUR and TYPE: stage-black ground, rider-paper off-white, one laminate red; Big Shoulders Display + Inter.
-   LAYOUT: poster hero, a rider-sheet band on paper, a day-sheet timeline, about, enquiry form, footer. */
-:root{color-scheme:dark;--bg:#110f0e;--bg2:#1b1816;--ink:#f3efe6;--mute:#b7aea2;--paper:#f3efe6;--pink:#141210;--red:#e2412f;--line:rgba(243,239,230,.14)}
+/* VOICE: understated and British. Say what's in the room and who made it, then stop.
+   IDEA: the TRC Instagram grid as a website: 4:5 photo tiles, white bordered cards and black cards.
+   PICTURE: the photos themselves; the only colour on the page comes from them and the posters.
+   COLOUR and TYPE: #000, #fff, #F4F4F4, #BBB labels on black; Anton caps with a full stop, IBM Plex Mono labels, Inter body.
+   LAYOUT: statement hero with photo, services, room grid, the crate, posters, how it runs, about, enquiry. */
+:root{color-scheme:light;--k:#000;--w:#fff;--off:#F4F4F4;--g:#BBBBBB;--m:#555}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.01em}
-h2{font-size:clamp(34px,5vw,52px)}
+body{margin:0;background:var(--off);color:var(--k);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,76px)}
+.lab{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 a{color:inherit}
 .band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
 .wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:background .2s,color .2s}
-.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
-.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.note{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:2px solid var(--k);background:var(--k);color:var(--w);text-decoration:none;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--k)}
+.btn:hover{background:var(--w);color:var(--k)}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+img{display:block;max-width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);background:rgba(17,15,14,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:22px;letter-spacing:.02em}
-.mark i{width:22px;height:28px;border-radius:3px;background:linear-gradient(var(--red) 0 30%,var(--paper) 30%);display:block}
-.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
-.nav ul a{text-decoration:none;color:var(--mute);padding:10px 0;display:inline-block}
-.nav ul a:hover{color:var(--ink)}
-@media(max-width:760px){.nav ul li:not(:last-child){display:none}}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,18px);background:var(--w);border-bottom:2px solid var(--k)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:44px;height:44px;border-radius:50%;border:1px solid #dbdbdb}
+.logo span{font-family:Anton,sans-serif;font-size:clamp(20px,2vw,26px);text-transform:uppercase;line-height:1}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;padding:12px 0;display:inline-block}
+.nav ul a:hover{text-decoration:underline}
+@media(max-width:820px){.nav ul li:not(:last-child){display:none}}
 </style>
 <nav class="nav" aria-label="Main">
-  <a class="mark" href="#top"><i aria-hidden="true"></i>The Rider Company</a>
-  <ul><li><a href="#what">What we do</a></li><li><a href="#how">How it works</a></li><li><a href="#about">About</a></li><li><a href="#enquire" style="color:var(--ink)">Enquire →</a></li></ul>
+  <a class="logo" href="#top"><img src="images/logo.png" alt="The Rider Company"><span>The Rider Company</span></a>
+  <ul class="lab"><li><a href="#what">What we do</a></li><li><a href="#rooms">Packages</a></li><li><a href="#posters">Bespoke posters</a></li><li><a href="#enquire"><b>Enquire →</b></a></li></ul>
 </nav>
 
 <style>
-.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 70% 0%,#2a1d1a 0%,var(--bg) 60%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(78vh,720px)}
-.hero h1{font-size:clamp(52px,8.4vw,112px);text-transform:uppercase}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:34em;margin:22px 0 30px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.pass{width:100%;max-width:460px;justify-self:center;aspect-ratio:4/5}
-.pass svg{width:100%;height:100%;overflow:visible}
-.sway{transform-origin:230px 0;animation:sway 7s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0}.pass{max-width:300px;order:-1;margin-bottom:-8px}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.card{background:var(--w);border:clamp(8px,1vw,14px) solid var(--k);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:28px}
+.hero h1{font-size:clamp(44px,5.6vw,84px)}
+.hero p{font-size:clamp(17px,1.5vw,19px);max-width:30em;margin:0 0 24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.photo{margin:0;border:2px solid var(--k);background:var(--k)}
+.photo img{width:100%;height:auto;filter:contrast(1.08) saturate(.85)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.card{min-height:0}.hero-photo{max-width:656px}}
 </style>
 <header class="band hero" id="top">
   <div class="wrap">
-    <div>
-      <h1>Let's create a better backstage</h1>
-      <p class="lead">We look after the people who make the show happen. Artist hospitality, advancing and backstage operations for festivals and live shows, run calmly and properly from first email to load-out.</p>
-      <div class="ctas"><a class="btn solid" href="#enquire">Start an enquiry</a><a class="btn" href="#what">What we do</a></div>
+    <div class="card">
+      <div>
+        <h1>To create a better backstage.</h1>
+        <p style="margin-top:24px">We curate the extras that make a festival backstage: welcome packs, bespoke posters, branded crates and local produce in the riders.</p>
+        <div class="ctas"><a class="btn" href="#enquire">Start an enquiry</a><a class="btn ghost" href="#rooms">See the packages</a></div>
+      </div>
     </div>
-    <div class="pass" aria-hidden="true">
-      <svg viewBox="0 0 460 575">
-        <defs>
-          <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9c9" stop-opacity=".38"/><stop offset="1" stop-color="#ffd9c9" stop-opacity="0"/></linearGradient>
-          <linearGradient id="beamR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2412f" stop-opacity=".45"/><stop offset="1" stop-color="#e2412f" stop-opacity="0"/></linearGradient>
-          <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf8f2"/><stop offset="1" stop-color="#e4ddd0"/></linearGradient>
-          <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        </defs>
-        <polygon points="40,-40 70,-40 260,575 -60,575" fill="url(#beam)"/>
-        <polygon points="400,-40 425,-40 520,575 240,575" fill="url(#beamR)"/>
-        <polygon points="230,-40 245,-40 330,575 150,575" fill="url(#beam)" opacity=".5"/>
-        <g class="sway">
-          <path d="M150 0 L205 150 M310 0 L255 150" stroke="#e2412f" stroke-width="14" stroke-linecap="round"/>
-          <rect x="214" y="138" width="32" height="30" rx="6" fill="#8b8681"/>
-          <g transform="translate(230 300) rotate(-3)">
-            <rect x="-128" y="-140" width="256" height="340" rx="16" fill="#000" opacity=".35" transform="translate(10 14)"/>
-            <rect x="-128" y="-140" width="256" height="340" rx="16" fill="url(#card)"/>
-            <rect x="-28" y="-128" width="56" height="10" rx="5" fill="#110f0e" opacity=".75"/>
-            <path d="M-128 -96 H128 V-40 H-128 Z" fill="#e2412f"/>
-            <text x="0" y="-60" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="27" fill="#fff" letter-spacing="1">THE RIDER COMPANY</text>
-            <text x="0" y="40" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="78" fill="#110f0e">ALL</text>
-            <text x="0" y="108" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="78" fill="#110f0e">AREAS</text>
-            <g fill="#110f0e">
-              <rect x="-96" y="148" width="3" height="30"/><rect x="-89" y="148" width="6" height="30"/><rect x="-78" y="148" width="2" height="30"/><rect x="-72" y="148" width="5" height="30"/><rect x="-62" y="148" width="2" height="30"/><rect x="-56" y="148" width="7" height="30"/><rect x="-44" y="148" width="3" height="30"/><rect x="-37" y="148" width="2" height="30"/><rect x="-31" y="148" width="6" height="30"/><rect x="-21" y="148" width="3" height="30"/>
-            </g>
-            <text x="96" y="176" text-anchor="end" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#6b645c">CREW · 2027</text>
-            <rect x="-128" y="-140" width="256" height="340" rx="16" fill="url(#gloss)" opacity=".5"/>
-          </g>
-        </g>
-      </svg>
-    </div>
+    <figure class="photo hero-photo"><img src="images/iron-maiden-crate.jpg" alt="Iron Maiden chocolate bar and a branded Tons of Rock crate of local produce"></figure>
   </div>
 </header>
 
 <style>
-.worked{border-block:1px solid var(--line);padding:22px max(5vw,18px)}
-.worked .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 34px}
-.worked span{font-size:13px;color:var(--mute)}
-.worked b{font-family:"Big Shoulders Display",sans-serif;font-weight:600;font-size:clamp(20px,2.2vw,26px);color:#d9d2c6;letter-spacing:.02em;white-space:nowrap}
+.worked{background:var(--k);color:var(--w);padding:20px max(5vw,18px)}
+.worked .wrap{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.worked .lab{color:var(--g)}
+.worked b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(15px,1.5vw,19px);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+@media(max-width:760px){.worked .wrap{flex-wrap:wrap;justify-content:flex-start}}
 </style>
-<section class="worked" aria-label="Who we've worked with">
-  <div class="wrap"><span>Worked with and for</span><b>Live Nation</b><b>AEG Presents</b><b>Tons of Rock</b><b>Findings</b><b>Slottsfjell</b><b>Vaulen</b></div>
+<section class="worked" aria-label="Trusted by">
+  <div class="wrap"><span class="lab">Trusted by</span><b>Live Nation</b><b>AEG Presents</b><b>Tons of Rock</b><b>Findings</b><b>Slottsfjell</b><b>Vaulen</b></div>
 </section>
 
 <style>
-.rider{background:var(--paper);color:#1a1715}
-.rider .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;border-bottom:3px solid #1a1715;padding-bottom:18px;margin-bottom:8px}
-.rider .head p{max-width:30em;margin:0;color:#4b443d}
-.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,64px)}
-.items li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:16px;padding:24px 0;border-bottom:1px dashed #b9b0a3}
-.tick{width:24px;height:24px;border:2px solid #1a1715;border-radius:4px;position:relative;margin-top:4px}
-.tick::after{content:"";position:absolute;left:6px;top:1px;width:7px;height:13px;border:solid var(--red);border-width:0 3px 3px 0;transform:rotate(45deg)}
-.items h3{font-size:28px;margin-bottom:6px}
-.items p{margin:0;color:#4b443d}
-.rider .note{color:#6b645c;margin-top:18px}
-@media(max-width:700px){.items{grid-template-columns:1fr}}
+.whead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px}
+.whead p{max-width:26em;margin:0;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2vw,28px) clamp(16px,2vw,28px);margin-top:40px}
+.svc article{border-top:6px solid var(--k);padding-top:14px}
+.svc h3{font-size:clamp(28px,2.6vw,36px);margin:6px 0 10px}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.svc p{margin:0}
+.statements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
+.statements div{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:28px;justify-content:space-between;min-height:240px}
+.statements .b{background:var(--k);color:var(--w)}.statements .b .lab{color:var(--g)}
+.statements .wt{background:var(--w);border:8px solid var(--k)}
+.statements h3{font-size:clamp(34px,4vw,54px)}
+@media(max-width:760px){.svc,.statements{grid-template-columns:1fr}}
 </style>
-<section class="band rider" id="what">
+<section class="band" id="what">
   <div class="wrap">
-    <div class="head"><h2>The rider, sorted</h2><p>Everything an artist and their crew need between arriving on site and walking off stage, handled by people who've done it for years.</p></div>
-    <ul class="items">
-      <li><span class="tick"></span><div><h3>Artist hospitality and riders</h3><p>Riders read properly, sourced sensibly and set up as asked. Catering, dressing-room stock and the small things that matter to the people on stage.</p></div></li>
-      <li><span class="tick"></span><div><h3>Advancing</h3><p>Schedules, guest lists, technical and hospitality requirements confirmed with tour managers ahead of time, so show day holds no surprises.</p></div></li>
-      <li><span class="tick"></span><div><h3>Backstage operations</h3><p>Dressing rooms, artist areas and crew catering run to time across a single show or a full festival weekend.</p></div></li>
-      <li><span class="tick"></span><div><h3>Ground transport</h3><p>Airport runs, hotel transfers and site shuttles planned around the running order, with drivers who know where they're going.</p></div></li>
-      <li><span class="tick"></span><div><h3>Festival content</h3><p>Honest, behind-the-scenes photography and social content from the artist side of the fence, for promoters and festivals.</p></div></li>
-      <li><span class="tick"></span><div><h3>Remote advancing</h3><p>For UK and European bands and DJs who need a reliable pair of hands on the advance without a full-time tour manager.</p></div></li>
-    </ul>
+    <div class="whead"><h2>What we do.</h2><p>The extras on the artist side of a festival. Pick one or several: each works as its own add-on.</p></div>
+    <div class="svc" id="svc"></div>
+    <div class="statements">
+      <div class="b"><span class="lab">Sourcing</span><h3>Local producers first.</h3></div>
+      <div class="wt"><span class="lab">After the show</span><h3>Any surplus stock is donated to a local food bank.</h3></div>
+    </div>
   </div>
 </section>
 
 <style>
-.day{background:var(--bg2)}
-.day .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
-.day .intro p{color:var(--mute);max-width:28em}
-.sheet{list-style:none;margin:0;padding:0}
-.sheet li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
-.sheet li:last-child{border-bottom:1px solid var(--line)}
-.sheet time{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:24px;color:var(--red);white-space:nowrap;line-height:1.1}
-.sheet h3{font-family:Inter,sans-serif;font-weight:600;font-size:18px;letter-spacing:0;margin-bottom:4px}
-.sheet p{margin:0;color:var(--mute)}
-@media(max-width:760px){.day .wrap{grid-template-columns:1fr}.sheet li{grid-template-columns:1fr;gap:6px}}
+.rooms{background:var(--w);border-block:2px solid var(--k)}
+.rooms .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}
+.rooms .head p{max-width:28em;margin:0}
+.grid{columns:3;column-gap:6px}
+.grid .photo{break-inside:avoid;margin-bottom:6px}
+@media(max-width:600px){.grid{columns:2}}
 </style>
-<section class="band day" id="how">
+<section class="band rooms" id="rooms">
   <div class="wrap">
-    <div class="intro"><h2>How a show runs with us</h2><p>Written like a day sheet, because that's how we think. One point of contact throughout, and nothing left to chance on the day.</p></div>
+    <div class="head"><h2>The packages.</h2></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.posters{background:var(--k);color:var(--w)}
+.posters .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}
+.posters .head p{max-width:30em;margin:0;color:#ddd}
+.pgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);align-items:start}
+@media(max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mount{background:var(--w);padding:clamp(6px,.8vw,12px);margin:0}
+.mount img{width:100%;height:auto;border:1px solid var(--k)}
+.mount figcaption{margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.5;text-transform:uppercase}
+</style>
+<section class="band posters" id="posters">
+  <div class="wrap">
+    <div class="head"><h2>Bespoke posters.</h2></div>
+    <div class="pgrid">
+      <figure class="mount"><img src="images/poster-the-hives.jpg" alt="Bespoke poster for The Hives" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-tom-morello.jpg" alt="Bespoke poster for Tom Morello" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-babymetal.jpg" alt="Bespoke poster for Babymetal" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-sepultura.jpg" alt="Bespoke poster for Sepultura" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-orbit-culture.jpg" alt="Bespoke poster for Orbit Culture" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-dream-theater.jpg" alt="Bespoke poster for Dream Theater" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-weezer.jpg" alt="Bespoke poster for Weezer" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-behemoth.jpg" alt="Bespoke poster for Behemoth" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-mayhem.jpg" alt="Bespoke poster for Mayhem" loading="lazy"></figure>
+      <figure class="mount"><img src="images/poster-raga-rockers.jpg" alt="Bespoke poster for Raga Rockers" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.how .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
+.sheet{list-style:none;margin:0;padding:0;border-top:2px solid var(--k)}
+.sheet li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--k)}
+.sheet time{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;padding-top:4px}
+.sheet h3{font-size:28px;margin-bottom:6px}
+.sheet p{margin:0}
+@media(max-width:760px){.how .wrap{grid-template-columns:1fr}.sheet li{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <div><h2>How it runs.</h2><p style="max-width:24em">One point of contact, from the first conversation to the last crate out.</p></div>
     <ol class="sheet">
-      <li><time>8 weeks out</time><div><h3>Brief</h3><p>We learn the event, the bill, the site and the budget, and agree exactly what we're looking after.</p></div></li>
-      <li><time>4 weeks out</time><div><h3>Advance</h3><p>Riders, arrivals, transport and schedules confirmed with every act. Suppliers booked.</p></div></li>
-      <li><time>Show days</time><div><h3>On site</h3><p>Artist areas set, transport running, hospitality to time. Problems dealt with quietly before anyone notices.</p></div></li>
-      <li><time>Day after</time><div><h3>Wrap</h3><p>Spend reconciled, feedback gathered and notes kept so next year starts further ahead.</p></div></li>
+      <li><time>Weeks out</time><div><h3>Brief.</h3><p>The bill, the rooms and the budget. You choose the extras you want.</p></div></li>
+      <li><time>Before the show</time><div><h3>Make.</h3><p>Posters printed, crates branded, chocolate wrapped, local produce and suppliers booked.</p></div></li>
+      <li><time>Show days</time><div><h3>Deliver.</h3><p>Everything on site and set up before the first band arrives.</p></div></li>
+      <li><time>After</time><div><h3>Wrap.</h3><p>Any surplus stock donated to a local food bank, notes kept for next year.</p></div></li>
     </ol>
   </div>
 </section>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
-.about p{color:var(--mute);margin:0 0 16px}
-.about p strong{color:var(--ink);font-weight:600}
-.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.facts li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.facts span{color:var(--mute)}
-.facts b{font-weight:600;text-align:right}
-@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band about" id="about">
-  <div class="wrap">
-    <div>
-      <h2 style="margin-bottom:22px">Run by people who've stood side of stage</h2>
-      <p><strong>The Rider Company is run by Joel McBride,</strong> who has spent more than twenty years in live music, as a touring musician, tour manager and in festival operations.</p>
-      <p>Each summer he works across several festivals in Norway, looking after artist advancing, hospitality, transport and backstage operations. The Rider Company brings that experience to promoters, festivals and artists who want the backstage done properly.</p>
-    </div>
-    <ul class="facts">
-      <li><span>In live music</span><b>20+ years</b></li>
-      <li><span>Based</span><b>UK, working across Europe</b></li>
-      <li><span>Works with</span><b>Promoters, festivals, artists</b></li>
-      <li><span>Instagram</span><b><a href="https://www.instagram.com/theridercompany/">@theridercompany</a></b></li>
-    </ul>
-  </div>
-</section>
-
-<style>
-.enq{background:var(--paper);color:#1a1715}
+.enq{background:var(--k);color:var(--w)}
 .enq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
-.enq .intro p{color:#4b443d}
+.enq .lab{color:var(--g)}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
+label{display:grid;gap:6px}
 .full{grid-column:1/-1}
-input,textarea,select{font:16px Inter,sans-serif;padding:12px 14px;min-height:46px;border:1.5px solid #1a1715;border-radius:10px;background:#fff;color:#1a1715;width:100%}
+input,textarea{font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border:2px solid var(--w);border-radius:0;background:var(--k);color:var(--w);width:100%}
+input::placeholder,textarea::placeholder{color:#888}
 textarea{min-height:120px;resize:vertical}
 fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
-legend{font-size:14px;font-weight:600;margin-bottom:8px;padding:0}
+legend{padding:0;margin-bottom:8px}
 .chip input{position:absolute;opacity:0;pointer-events:none}
-.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid #1a1715;border-radius:999px;font-weight:500;cursor:pointer}
-.chip input:checked+span{background:#1a1715;color:var(--paper)}
-.chip input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
-.enq .btn{border-color:#1a1715;justify-self:start}
-#done{display:none;grid-column:1/-1;background:#fff;border-left:4px solid var(--red);padding:14px 16px;border-radius:6px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--w);font-family:"IBM Plex Mono",monospace;font-size:13px;text-transform:uppercase;cursor:pointer}
+.chip input:checked+span{background:var(--w);color:var(--k)}
+.chip input:focus-visible+span{outline:3px solid var(--w);outline-offset:2px}
+.enq .btn{background:var(--w);color:var(--k);border-color:var(--w);justify-self:start}
+.enq .btn:hover{background:var(--k);color:var(--w)}
+#done{display:none;grid-column:1/-1;border:2px solid var(--w);padding:14px 16px;margin:0}
 @media(max-width:760px){.enq .wrap{grid-template-columns:1fr}form{grid-template-columns:1fr}}
 </style>
 <section class="band enq" id="enquire">
   <div class="wrap">
-    <div class="intro">
-      <h2 style="margin-bottom:18px">Tell us about your show</h2>
-      <p>A few details and we'll get back to you. Or email <a href="mailto:joel@the-rider-company.com">joel@the-rider-company.com</a> directly.</p>
+    <div>
+      <h2 style="margin-bottom:20px">Tell us about your festival.</h2>
+      <p>A few details and we'll get back to you. Or email <a href="mailto:joel@the-rider-company.com">joel@the-rider-company.com</a>.</p>
     </div>
     <form id="f" novalidate>
-      <label>Name<input id="n" name="name" autocomplete="name" required></label>
-      <label>Email<input id="e" name="email" type="email" autocomplete="email" required></label>
-      <label>Event or artist<input id="ev" name="event"></label>
-      <label>Dates<input id="d" name="dates" placeholder="e.g. 18–20 June 2027"></label>
-      <fieldset class="full"><legend>What do you need?</legend>
-        <label class="chip"><input type="checkbox" value="Hospitality and riders"><span>Hospitality and riders</span></label>
-        <label class="chip"><input type="checkbox" value="Advancing"><span>Advancing</span></label>
-        <label class="chip"><input type="checkbox" value="Backstage operations"><span>Backstage operations</span></label>
-        <label class="chip"><input type="checkbox" value="Ground transport"><span>Ground transport</span></label>
-        <label class="chip"><input type="checkbox" value="Festival content"><span>Festival content</span></label>
+      <label><span class="lab">Name</span><input id="n" name="name" autocomplete="name"></label>
+      <label><span class="lab">Email</span><input id="e" name="email" type="email" autocomplete="email"></label>
+      <label><span class="lab">Festival or event</span><input id="ev" name="event"></label>
+      <label><span class="lab">Dates</span><input id="d" name="dates" placeholder="e.g. 18–20 June 2027"></label>
+      <fieldset class="full"><legend class="lab">What do you need?</legend>
+        <label class="chip"><input type="checkbox" name="needs" value="Welcome packs"><span>Welcome packs</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Branded crates"><span>Branded crates</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Local produce"><span>Local produce</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Branded chocolate"><span>Branded chocolate</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Bespoke posters"><span>Bespoke posters</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Poster wall"><span>Poster wall</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Instrument furniture"><span>Instrument furniture</span></label>
+        <label class="chip"><input type="checkbox" name="needs" value="Backstage suppliers"><span>Backstage suppliers</span></label>
       </fieldset>
-      <label class="full">Anything else<textarea id="m" name="message" placeholder="Number of acts, site, budget, anything we should know"></textarea></label>
-      <button class="btn solid" type="submit">Send enquiry</button>
+      <label class="full"><span class="lab">Anything else</span><textarea id="m" name="message" placeholder="Number of acts, site, budget"></textarea></label>
+      <button class="btn" type="submit">Send enquiry</button>
       <p id="done" role="status"></p>
     </form>
   </div>
 </section>
 
 <style>
-footer{padding:36px max(5vw,18px);border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;font-size:14px;color:var(--mute)}
-footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer{background:var(--k);color:var(--g);padding:28px max(5vw,18px);border-top:1px solid #333}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
+footer a{text-decoration:none}footer a:hover{color:var(--w)}
 </style>
 <footer>
-  <div class="wrap">
+  <div class="wrap lab">
     <span>© 2026 The Rider Company</span>
     <span><a href="mailto:joel@the-rider-company.com">joel@the-rider-company.com</a> · <a href="https://www.instagram.com/theridercompany/">Instagram</a></span>
   </div>
@@ -253,17 +246,41 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <script>
 {
+  const svc=[
+    ['Welcome packs.','A box for each act on arrival: local treats, a note, the small things people remember.'],
+    ['Branded crates.','Wooden crates painted and branded for the festival, filled for each dressing room.'],
+    ['Local produce.','We work with local brands, so we can provide local treats in your rider.'],
+    ['Branded chocolate.','Bars wrapped with the act\'s or the festival\'s name.'],
+    ['Bespoke posters.','One-off prints in their dressing room.'],
+    ['Poster wall.','The first lineup poster of every act playing.'],
+    ['Instrument furniture.','Furniture made from instruments, for dressing rooms and artist areas.'],
+    ['Backstage suppliers.','Extra services brought in for artists and crew, from a tattoo stand to a hairdresser.']
+  ];
+  document.getElementById('svc').innerHTML=svc.map(([t,d],i)=>`<article><div class="lab">${String(i+1).padStart(2,'0')}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
+  const B='images/';
+  const shots=[
+    ['karpe-chocolate.jpg','Named bars — Karpe',''],
+    ['dogstar-crate.jpg','Crate — Dogstar',''],
+    ['vaulen-welcome-bag.jpg','Welcome bag','Vaulen'],
+    ['weezer-spread.jpg','Spread — Weezer',''],
+    ['green-day-chocolate.jpg','Green Day chocolate bars','Tons of Rock'],
+    ['backstage-poster-wall.jpg','Backstage poster wall','Tons of Rock'],
+    ['zara-larsson-welcome-pack.jpg','Welcome pack for Zara Larsson','Vaulen'],
+    ['painted-crates.jpg','Painted crates','Tons of Rock'],
+    ['flight-case-drinks.jpg','Drinks in a flight case with Tons of Rock chocolate bars','Tons of Rock']
+  ];
+  document.getElementById('grid').innerHTML=shots.map(([id,a,b])=>`<figure class="photo"><img src="${B+id}" alt="${a}${b?', '+b:''}" loading="lazy"></figure>`).join('');
+
   const f=document.getElementById('f'),done=document.getElementById('done');
   f.addEventListener('submit',ev=>{
     ev.preventDefault();
     const v=id=>document.getElementById(id).value.trim();
-    if(!v('n')||!/^\S+@\S+\.\S+$/.test(v('e'))){done.style.display='block';done.textContent='Please add your name and a valid email address.';return}
-    const needs=[...f.querySelectorAll('fieldset input:checked')].map(i=>i.value).join(', ')||'Not specified';
-    const body=`Name: ${v('n')}\nEmail: ${v('e')}\nEvent or artist: ${v('ev')}\nDates: ${v('d')}\nNeeds: ${needs}\n\n${v('m')}`;
-    const href='mailto:joel@the-rider-company.com?subject='+encodeURIComponent('Enquiry: '+(v('ev')||v('n')))+'&body='+encodeURIComponent(body);
     done.style.display='block';
-    done.textContent='Your email app should open with the enquiry filled in. If it doesn\'t, email joel@the-rider-company.com.';
-    location.href=href;
+    if(!v('n')||!/^\S+@\S+\.\S+$/.test(v('e'))){done.textContent='Please add your name and a valid email address.';return}
+    const needs=[...f.querySelectorAll('fieldset input:checked')].map(i=>i.value).join(', ')||'Not specified';
+    const body=`Name: ${v('n')}\nEmail: ${v('e')}\nFestival or event: ${v('ev')}\nDates: ${v('d')}\nNeeds: ${needs}\n\n${v('m')}`;
+    done.textContent="Your email app should open with the enquiry filled in. If it doesn't, email joel@the-rider-company.com.";
+    location.href='mailto:joel@the-rider-company.com?subject='+encodeURIComponent('Enquiry: '+(v('ev')||v('n')))+'&body='+encodeURIComponent(body);
   });
 }
 </script>
