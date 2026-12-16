@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Rider Company</title>
+<title>The Rider Company | Artist Hospitality</title>
 <meta name="description" content="The Rider Company makes the backstage extras for festivals: welcome packs, bespoke posters, branded crates and chocolate, local produce, instrument furniture and backstage suppliers. London and Oslo.">
 <link rel="canonical" href="https://the-rider-company.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Rider Company — to create a better backstage">
+<meta property="og:title" content="The Rider Company | Artist Hospitality">
 <meta property="og:description" content="Welcome packs, bespoke posters, branded crates and more for festival backstages. London / Oslo.">
 <meta property="og:url" content="https://the-rider-company.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,7 +73,7 @@ img{display:block;max-width:100%}
   <div class="wrap">
     <div class="card">
       <div>
-        <h1>To create a better backstage.</h1>
+        <h1>We make your backstage memorable.</h1>
         <p style="margin-top:24px">We curate the extras that make a festival backstage: welcome packs, bespoke posters, branded crates and local produce in the riders.</p>
         <div class="ctas"><a class="btn" href="#enquire">Start an enquiry</a><a class="btn ghost" href="#rooms">See the packages</a></div>
       </div>
@@ -182,32 +182,15 @@ legend{padding:0;margin-bottom:8px}
 .enq .btn:hover{background:var(--k);color:var(--w)}
 #done{display:none;grid-column:1/-1;border:2px solid var(--w);padding:14px 16px;margin:0}
 @media(max-width:760px){.enq .wrap{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+.enq .contact-line{display:block}
+.enq .contact-line p{font-size:16px;margin:0 0 28px}
+.enq .contact-line .email{font-size:16px;color:var(--w);text-decoration:none;border-bottom:1px solid var(--w);padding-bottom:4px;word-break:break-all}
+.enq .contact-line .email:hover{color:var(--g);border-color:var(--g)}
 </style>
 <section class="band enq" id="enquire">
-  <div class="wrap">
-    <div>
-      <h2 style="margin-bottom:20px">Tell us about your festival.</h2>
-      <p>A few details and we'll get back to you. Or email <a href="mailto:joel@the-rider-company.com">joel@the-rider-company.com</a>.</p>
-    </div>
-    <form id="f" novalidate>
-      <label><span class="lab">Name</span><input id="n" name="name" autocomplete="name"></label>
-      <label><span class="lab">Email</span><input id="e" name="email" type="email" autocomplete="email"></label>
-      <label><span class="lab">Festival or event</span><input id="ev" name="event"></label>
-      <label><span class="lab">Dates</span><input id="d" name="dates" placeholder="e.g. 18–20 June 2027"></label>
-      <fieldset class="full"><legend class="lab">What do you need?</legend>
-        <label class="chip"><input type="checkbox" name="needs" value="Welcome packs"><span>Welcome packs</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Branded crates"><span>Branded crates</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Local produce"><span>Local produce</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Branded chocolate"><span>Branded chocolate</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Bespoke posters"><span>Bespoke posters</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Poster wall"><span>Poster wall</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Instrument furniture"><span>Instrument furniture</span></label>
-        <label class="chip"><input type="checkbox" name="needs" value="Backstage suppliers"><span>Backstage suppliers</span></label>
-      </fieldset>
-      <label class="full"><span class="lab">Anything else</span><textarea id="m" name="message" placeholder="Number of acts, site, budget"></textarea></label>
-      <button class="btn" type="submit">Send enquiry</button>
-      <p id="done" role="status"></p>
-    </form>
+  <div class="wrap contact-line">
+    <p>Contact us about your festival or event.</p>
+    <a class="email" href="mailto:joel@the-rider-company.com">joel@the-rider-company.com</a>
   </div>
 </section>
 
@@ -250,17 +233,6 @@ footer a{text-decoration:none}footer a:hover{color:var(--w)}
   ];
   document.getElementById('grid').innerHTML=shots.map(([id,a,b])=>`<figure class="photo"><img src="${B+id}" alt="${a}${b?', '+b:''}" loading="lazy"></figure>`).join('');
 
-  const f=document.getElementById('f'),done=document.getElementById('done');
-  f.addEventListener('submit',ev=>{
-    ev.preventDefault();
-    const v=id=>document.getElementById(id).value.trim();
-    done.style.display='block';
-    if(!v('n')||!/^\S+@\S+\.\S+$/.test(v('e'))){done.textContent='Please add your name and a valid email address.';return}
-    const needs=[...f.querySelectorAll('fieldset input:checked')].map(i=>i.value).join(', ')||'Not specified';
-    const body=`Name: ${v('n')}\nEmail: ${v('e')}\nFestival or event: ${v('ev')}\nDates: ${v('d')}\nNeeds: ${needs}\n\n${v('m')}`;
-    done.textContent="Your email app should open with the enquiry filled in. If it doesn't, email joel@the-rider-company.com.";
-    location.href='mailto:joel@the-rider-company.com?subject='+encodeURIComponent('Enquiry: '+(v('ev')||v('n')))+'&body='+encodeURIComponent(body);
-  });
 }
 </script>
 </body>
